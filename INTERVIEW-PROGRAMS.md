@@ -26,6 +26,8 @@ int nthFibonacci(int n){
         else return (nthFibonacci(n-1)+nthFibonacci(n-2));
     }
 
+# 8. REVERSE A STRING
+
     string reverseWord(string str)
     {
          int start=0, end=str.length()-1;
